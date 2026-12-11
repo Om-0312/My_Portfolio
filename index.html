@@ -107,6 +107,7 @@
 
     <main class="container mx-auto px-6">
 
+        <!-- Hero Section -->
         <section id="hero" class="relative pt-24 pb-32 md:pt-40 md:pb-52 flex items-center min-h-screen z-10">
             <div class="hero-background-container"></div>
             
@@ -117,34 +118,45 @@
                     OM DHENGLE
                 </h1>
                 
-                <p class="text-2xl sm:text-3xl font-light text-gray-400 mb-8">
-                    A Passionate <span class="font-bold text-gray-300">Android Application Developer</span>(Kotlin/Java)
+                <p class="text-2xl sm:text-3xl font-light text-gray-300 mb-4">
+                    <span class="font-bold text-white">Android &amp; Flutter Full-Stack Developer</span>
                 </p>
+
+                <p class="text-xs sm:text-sm font-mono text-indigo-300 bg-indigo-950/60 border border-indigo-500/30 px-4 py-2 rounded-full inline-block mb-8">
+                    Kotlin • Java • Flutter (Dart) • Node.js • PostgreSQL • React (TSX)
+                </p>
+
                 <p class="max-w-2xl mx-auto text-lg text-gray-400 mb-10">
-                    Transforming ideas into engaging Android applications that make a difference.
+                    Architecting scalable native Android &amp; cross-platform Flutter applications backed by robust Node.js APIs and interactive Web Admin Portals.
                 </p>
-                <a href="#projects" class="inline-block px-8 py-3 bg-indigo-600 text-white font-semibold rounded-full shadow-lg hover:bg-indigo-700 transition duration-300 transform hover:scale-105">
-                    View My Work
-                </a>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#projects" class="px-8 py-3 bg-indigo-600 text-white font-semibold rounded-full shadow-lg hover:bg-indigo-700 transition duration-300 transform hover:scale-105">
+                        View My Work
+                    </a>
+                    <a href="Assets/OM_CV.pdf" target="_blank" class="px-8 py-3 border border-indigo-400 text-indigo-400 font-semibold rounded-full hover:bg-indigo-400 hover:text-gray-900 transition duration-300 transform hover:scale-105">
+                        Download CV
+                    </a>
+                </div>
             </div>
         </section>
 
+        <!-- About Me Section -->
         <section id="about" class="py-20 md:py-28 border-t border-gray-800">
             <h2 class="text-4xl font-bold text-white text-center mb-12">About Me</h2>
             <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12">
                 
                 <div class="flex-shrink-0 w-64 h-64 rounded-full overflow-hidden bg-gray-800 border-4 border-indigo-500 shadow-2xl neon-border">
-                    <img src="Assets/Pass.jpeg" alt="Professional portrait (Background removed for clean look)" class="w-full h-full object-cover">
+                    <img src="Assets/Pass.jpeg" alt="Om Dhengle Portrait" class="w-full h-full object-cover">
                 </div>
                 
                 <div class="md:text-left text-center">
                     <p class="text-gray-300 text-lg mb-6 leading-relaxed">
-                        I am a highly driven **Android Developer** with **1+ years of hands-on experience** in mobile app development, accessibility design, and real-world deployment. My journey began with a fascination for bridging communication gaps through technology, leading me to master the art of building intuitive, camera-powered Android apps using **Kotlin/Java, XML, and ML Kit**.
+                        I am a highly driven <strong class="text-white">Android &amp; Flutter Developer</strong> with hands-on experience across native Android (<strong class="text-indigo-400">Kotlin, Java, XML, MVVM</strong>), cross-platform mobile development (<strong class="text-indigo-400">Flutter, Dart</strong>), and full-stack web/backend engineering (<strong class="text-indigo-400">Node.js, PostgreSQL, React TSX</strong>).
                     </p>
-                    <p class="text-gray-300 text-lg leading-relaxed">
-                        I thrive in collaborative environments and am committed to delivering clean, efficient, and scalable solutions that empower users—especially those with disabilities or limited access to resources. My core philosophy centers on continuous learning and applying user-centric, emotionally resonant design principles to every project. I hold a degree in Computer Applications from Dr.Babasaheb Ambedkar Marathwada University, Chh.Sambhajinagar.
+                    <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                        Currently working as an <strong class="text-white">Android Developer at Darubrahma Automation Robotics</strong> engineering drone management ecosystems, and delivering production-ready freelance e-commerce solutions. Dedicated to building clean, scalable, user-centric products that solve real-world problems.
                     </p>
-                    <div class="mt-8 flex justify-center md:justify-start">
+                    <div class="flex justify-center md:justify-start">
                         <a href="Assets/OM_CV.pdf" target="_blank" class="inline-flex items-center px-6 py-2 border border-indigo-400 text-indigo-400 rounded-full hover:bg-indigo-400 hover:text-gray-900 transition duration-300 font-medium">
                             <i data-lucide="download" class="w-5 h-5 mr-2"></i> Download CV
                         </a>
@@ -153,105 +165,141 @@
             </div>
         </section>
 
+        <!-- Technical Skills Section -->
         <section id="skills" class="py-20 md:py-28 border-t border-gray-800">
-            <h2 class="text-4xl font-bold text-white text-center mb-12">Technical Skills & Expertise</h2>
-            <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+            <h2 class="text-4xl font-bold text-white text-center mb-12">Technical Skills &amp; Expertise</h2>
+            <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
 
                 <div class="bg-gray-800 p-6 rounded-xl shadow-2xl transition duration-300 hover:shadow-indigo-500/30">
                     <h3 class="text-2xl font-semibold text-indigo-400 mb-4 flex items-center">
-                        <i data-lucide="code" class="w-6 h-6 mr-3"></i> Core Development
+                        <i data-lucide="smartphone" class="w-6 h-6 mr-3"></i> Mobile Development
                     </h3>
                     <ul class="space-y-3 text-gray-300">
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Android Development (Kotlin/Java, XML) </li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> CameraX & ML Kit Integration </li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> UI/UX Design for Accessibility</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Flutter &amp; Dart (Cross-Platform)</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Android (Kotlin, Java, XML)</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> MVVM &amp; Clean Architecture</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> CameraX &amp; ML Kit Integration</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Provider State Management</li>
                     </ul>
                 </div>
 
                 <div class="bg-gray-800 p-6 rounded-xl shadow-2xl transition duration-300 hover:shadow-indigo-500/30">
                     <h3 class="text-2xl font-semibold text-indigo-400 mb-4 flex items-center">
-                        <i data-lucide="server" class="w-6 h-6 mr-3"></i> Backend & Data
+                        <i data-lucide="server" class="w-6 h-6 mr-3"></i> Backend &amp; Web
                     </h3>
                     <ul class="space-y-3 text-gray-300">
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Firebase Realtime Database / Firestore</li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> SQLite for Android</li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> RESTful API Integration</li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> JSON Parsing & Data Handling</li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Basic Node.js for API Testing</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Node.js &amp; Express.js REST APIs</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> PostgreSQL &amp; SQLite Databases</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> React (TSX) &amp; Tailwind CSS</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Bcrypt &amp; JWT Security Auth</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Firebase Auth &amp; Firestore</li>
                     </ul>
                 </div>
 
                 <div class="bg-gray-800 p-6 rounded-xl shadow-2xl transition duration-300 hover:shadow-indigo-500/30">
                     <h3 class="text-2xl font-semibold text-indigo-400 mb-4 flex items-center">
-                        <i data-lucide="workflow" class="w-6 h-6 mr-3"></i> Tools & Workflow
+                        <i data-lucide="workflow" class="w-6 h-6 mr-3"></i> Tools &amp; Workflow
                     </h3>
                     <ul class="space-y-3 text-gray-300">
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Android Studio</li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> IntelliJ IDEA</li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Visual Studio Code</li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Git & GitHub</li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> MySQL Workbench 8.0 CE</li>
-                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Postman</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Android Studio &amp; VS Code</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Git &amp; GitHub Version Control</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> pgAdmin 4 &amp; Postman API</li>
+                        <li class="flex items-center"><i data-lucide="check-circle" class="w-4 h-4 mr-2 text-green-400"></i> Agile Sprints &amp; Team Delivery</li>
                     </ul>
                 </div>
 
             </div>
         </section>
 
+        <!-- Featured Projects Section -->
         <section id="projects" class="py-20 md:py-28 border-t border-gray-800">
             <h2 class="text-4xl font-bold text-white text-center mb-12">Featured Projects</h2>
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
 
-                <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition duration-500 ease-in-out">
-                    <img src="Assets/al.png" alt="Shantisagar Traders Mockup" class="w-full h-56 object-cover border-b border-gray-700">
-                    <div class="p-6">
-                        <h3 class="text-3xl font-bold text-indigo-400 mb-3">Shantisagar Traders Android App</h3>
-                        <p class="text-gray-400 mb-4">
-                            A full-featured e-commerce Android application built using Java, XML, and SQLite. Designed for Shantisagar Traders to streamline product browsing, cart management, and cash-on-delivery checkout. Includes secure login, user profile management, and backend API integration via Node.js.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Java</span>
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">XML</span>
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">SQLite</span>
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Node.js</span>
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Volley</span>
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Glide</span>
+                <!-- Project 1: SuperKart E-Commerce & Admin -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition duration-500 ease-in-out flex flex-col">
+                    <div class="bg-gradient-to-r from-amber-500 to-indigo-600 h-48 flex items-center justify-center p-6 text-center">
+                        <div>
+                            <span class="text-3xl font-black text-white tracking-wider">SuperKart</span>
+                            <p class="text-xs text-amber-200 font-bold mt-1">Gamified E-Commerce &amp; Control Center</p>
                         </div>
-                        <div class="flex space-x-4 mt-5">
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-bold text-indigo-400 mb-3">SuperKart — E-Commerce &amp; Admin Portal</h3>
+                            <p class="text-gray-400 mb-4 text-sm leading-relaxed">
+                                Full-stack gamified e-commerce platform featuring live Flash Contest drops, metallic vector scratch cards, 0% Loss Guarantee redemptions, and a 360&deg; React (TSX) Web Admin Control Portal for revenue analytics, 1-click order dispatches, and CSV reports.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-medium bg-gray-700 text-amber-300 px-3 py-1 rounded-full border border-amber-500/30">Flutter</span>
+                                <span class="text-xs font-medium bg-gray-700 text-indigo-300 px-3 py-1 rounded-full border border-indigo-500/30">Dart</span>
+                                <span class="text-xs font-medium bg-gray-700 text-emerald-300 px-3 py-1 rounded-full border border-emerald-500/30">Node.js</span>
+                                <span class="text-xs font-medium bg-gray-700 text-blue-300 px-3 py-1 rounded-full border border-blue-500/30">PostgreSQL</span>
+                                <span class="text-xs font-medium bg-gray-700 text-purple-300 px-3 py-1 rounded-full border border-purple-500/30">React (TSX)</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-4 mt-4 pt-4 border-t border-gray-700">
+                            <a href="https://github.com/Om-0312/Shoe_Store.git" target="_blank" class="flex items-center text-indigo-400 hover:text-indigo-300 transition duration-300 font-medium">
+                                <i data-lucide="github" class="w-5 h-5 mr-1"></i> Mobile Repository
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Shantisagar Traders -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition duration-500 ease-in-out flex flex-col">
+                    <img src="Assets/al.png" alt="Shantisagar Traders Mockup" class="w-full h-48 object-cover border-b border-gray-700">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-bold text-indigo-400 mb-3">Shantisagar Traders Android App</h3>
+                            <p class="text-gray-400 mb-4 text-sm leading-relaxed">
+                                A full-featured e-commerce Android application built using Java, XML, and SQLite to streamline product browsing, cart management, and cash-on-delivery checkout with secure login and profile management.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Java</span>
+                                <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">XML</span>
+                                <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">SQLite</span>
+                                <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Node.js</span>
+                            </div>
+                        </div>
+                        <div class="flex space-x-4 mt-4 pt-4 border-t border-gray-700">
                             <a href="https://github.com/Om-0312/Shantisagar-Traders.git" target="_blank" class="flex items-center text-gray-400 hover:text-indigo-400 transition duration-300 font-medium">
                                 <i data-lucide="github" class="w-5 h-5 mr-1"></i> Code
                             </a>
                             <a href="https://drive.google.com/file/d/1z0K35n1NADFiMLPjzQfO4SuTGKvTRCdN/view?usp=sharing" target="_blank" class="flex items-center text-indigo-400 hover:text-indigo-300 transition duration-300 font-medium border-b border-indigo-400">
-                                <i data-lucide="external-link" class="w-5 h-5 mr-1"></i> Live Demo
+                                <i data-lucide="external-link" class="w-5 h-5 mr-1"></i> Demo
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition duration-500 ease-in-out">
-                    <img src="Assets/sign_bridge_logo.jpg" alt="SignBridge Mockup" class="w-full h-56 object-cover border-b border-gray-700">
-                    <div class="p-6">
-                        <h3 class="text-3xl font-bold text-indigo-400 mb-3">SignBridge: AI-Powered Sign Language Translator</h3>
-                        <p class="text-gray-400 mb-4">
-                            An accessibility-focused Android app that bridges communication gaps using camera-based gesture recognition and AI-generated sign language animations. Designed to empower deaf and hard-of-hearing users in real-time conversations.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Android</span>
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Java</span>
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">CameraX</span>
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">ML Kit</span>
-                            <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Accessibility</span>
+                <!-- Project 3: SignBridge -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden shadow-2xl transform hover:scale-[1.02] transition duration-500 ease-in-out flex flex-col">
+                    <img src="Assets/sign_bridge_logo.jpg" alt="SignBridge Mockup" class="w-full h-48 object-cover border-b border-gray-700">
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-bold text-indigo-400 mb-3">SignBridge: AI Sign Translator</h3>
+                            <p class="text-gray-400 mb-4 text-sm leading-relaxed">
+                                Accessibility-focused Android app bridging communication gaps using camera-based gesture recognition and AI sign language animations to empower deaf and hard-of-hearing users in real time.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Android</span>
+                                <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">Java</span>
+                                <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">CameraX</span>
+                                <span class="text-xs font-medium bg-gray-700 text-gray-300 px-3 py-1 rounded-full">ML Kit</span>
+                            </div>
                         </div>
-                        <div class="flex space-x-4 mt-5">
+                        <div class="flex space-x-4 mt-4 pt-4 border-t border-gray-700">
                             <a href="https://github.com/Om-0312/Sign_Bridge" target="_blank" class="flex items-center text-gray-400 hover:text-indigo-400 transition duration-300 font-medium">
                                 <i data-lucide="github" class="w-5 h-5 mr-1"></i> Code
                             </a>
                             <a href="https://drive.google.com/file/d/1J2MxCjtT5DZB5vwjcBqPNPjqBk88vkdX/view?usp=sharing" target="_blank" class="flex items-center text-indigo-400 hover:text-indigo-300 transition duration-300 font-medium border-b border-indigo-400">
-                                <i data-lucide="external-link" class="w-5 h-5 mr-1"></i> Live Demo
+                                <i data-lucide="external-link" class="w-5 h-5 mr-1"></i> Demo
                             </a>
                         </div>
                     </div>
                 </div>
+
             </div>
             <div class="text-center mt-12">
                 <a href="https://github.com/Om-0312" target="_blank" class="inline-block px-8 py-3 border-2 border-indigo-600 text-indigo-400 font-semibold rounded-full hover:bg-indigo-600 hover:text-white transition duration-300">
@@ -260,10 +308,11 @@
             </div>
         </section>
 
+        <!-- Contact Section -->
         <section id="contact" class="py-20 md:py-28 border-t border-gray-800 mb-10">
             <h2 class="text-4xl font-bold text-white text-center mb-6">Get In Touch</h2>
             <p class="text-xl text-gray-400 text-center mb-12 max-w-3xl mx-auto">
-                Have a project in mind, or just want to say hi? I'd love to hear from you😊💕.
+                Have a project in mind, or just want to connect? Feel free to reach out anytime!
             </p>
             
             <div class="max-w-xl mx-auto bg-gray-800 p-8 rounded-xl shadow-2xl">
